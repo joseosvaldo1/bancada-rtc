@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Testes e ferramentas
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Builds e pacotes locais
+/build/
+/dist/
+*.spec
+
+# Dados locais e logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
