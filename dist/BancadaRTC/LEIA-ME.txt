@@ -1,0 +1,13 @@
+Bancada RTC 0.1.0
+Aplicação desktop para Windows x64
+
+Para iniciar, execute BancadaRTC.exe. Os componentes Python e Qt estão incluídos
+nesta pasta; Python não precisa ser instalado no computador de destino.
+
+Os motores fiscais e seus bancos de dados não estão incluídos no pacote. Para
+simular operações, configure os serviços locais dos motores oficiais. Java 25
+x64 também é necessário quando a aplicação for responsável por iniciar os JARs.
+Consulte docs/motores-locais.md no repositório para as variáveis de ambiente e
+instruções de configuração.
+
+O histórico da aplicação é armazenado localmente no perfil do usuário do Windows.

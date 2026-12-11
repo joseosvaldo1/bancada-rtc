@@ -14,7 +14,6 @@ htmlcov/
 
 # Builds e pacotes locais
 /build/
-/dist/
 *.spec
 
 # Dados locais e logs
